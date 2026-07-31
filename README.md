@@ -20,9 +20,9 @@ create an issue on the issues tab.
 Usage: iris [-b <ADDRESS>] [-d <DIRECTORY>] [port]
 
 optional arguments:
-   -b, --bind <ADDRESS>         Bind the server to a specific IP address. 0.0.0.0 if empty
-   -d, --dir  <DIRECTORY>       Path of the directory that should be served
-              <port>            Bind on specific port. Port 8000 if empt
+   -b, --bind <ADDRESS>        Set listening IP address [default: 0.0.0.0]
+   -d, --dir  <DIRECTORY>      Path to the directory to serve [default: current dir]
+              <port>           Set listening port [default: 8000]
 ```
 
 ## License
