@@ -15,6 +15,16 @@ create an issue on the issues tab.
 - Small, minimal and self-contained
 - Fast (Faster than `python.http`)
 
+## Usage
+```bash
+Usage: iris [-b <ADDRESS>] [-d <DIRECTORY>] [port]
+
+optional arguments:
+   -b, --bind <ADDRESS>         Bind the server to a specific IP address. 0.0.0.0 if empty
+   -d, --dir  <DIRECTORY>       Path of the directory that should be served
+              <port>            Bind on specific port. Port 8000 if empt
+```
+
 ## License
 
 Iris is licensed under Mozilla Public License Version 2.0. Please see
