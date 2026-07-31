@@ -14,9 +14,9 @@ int main(int argc, char *argv[]) {
         if ((strcmp(argv[i], "-h") == 0) || (strcmp(argv[i], "--help") == 0)) {
             fprintf(stderr, "Usage: %s [-b ADDRESS] [-d DIRECTORY] [port]\n", argv[0]);
             return 0;
-        } else if (strcmp(argv[i], "-b") == 0 && i + 1 < argc) {
+        } else if ((strcmp(argv[i], "-b") == 0 || strcmp(argv[i], "--bind")== 0)  && i + 1 < argc) {
             strncpy(address, argv[++i], sizeof(address) - 1);
-        } else if (strcmp(argv[i], "-d") == 0 && i + 1 < argc) {
+        } else if ((strcmp(argv[i], "-d") == 0 || strcmp(argv[i], "--dir") == 0) && i + 1 < argc) {
             strncpy(directory, argv[++i], sizeof(directory) - 1);
         } else {
             port = atoi(argv[i]);
