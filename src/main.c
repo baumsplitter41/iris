@@ -12,7 +12,11 @@ int main(int argc, char *argv[]) {
 
     for (int i = 1; i < argc; ++i) {
         if ((strcmp(argv[i], "-h") == 0) || (strcmp(argv[i], "--help") == 0)) {
-            fprintf(stderr, "Usage: %s [-b ADDRESS] [-d DIRECTORY] [port]\n", argv[0]);
+            fprintf(stderr, "Usage: %s [-b <ADDRESS>] [-d <DIRECTORY>] [port]\t"
+                "\n\noptional arguments:\n"
+                "   -b, --bind <ADDRESS>        Bind the server to a specific IP address. 0.0.0.0 if empty\n"
+                "   -d, --dir  <DIRECTORY>      Path of the directory that should be served\n"
+                "              <port>           Bind on specific port. Port 8000 if empty\n", argv[0]);
             return 0;
         } else if ((strcmp(argv[i], "-b") == 0 || strcmp(argv[i], "--bind")== 0)  && i + 1 < argc) {
             strncpy(address, argv[++i], sizeof(address) - 1);
